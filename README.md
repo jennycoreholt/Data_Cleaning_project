@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project delves into cleaning data using SQL. The dataset, which is being cleaned and transformed for later analysis, is based on the USA housing market. 
+This project delves into cleaning data using SQL. The dataset, which is being cleaned and transformed for later analysis, is based on the Nashville, USA housing market. 
 
 ### Project Objective
 
